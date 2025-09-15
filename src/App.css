@@ -1,0 +1,35 @@
+.animate-marquee {
+  animation: marquee 25s linear infinite;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.testimonials-swiper {
+  padding-block: 20px;
+}
+
+.testimonials-swiper .swiper-slide {
+  height: auto;
+}
+
+/* hide default swiper button navigation */
+.testimonials-swiper .swiper-button-next::after,
+.testimonials-swiper .swiper-button-prev::after {
+  display: none;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  display: none;
+}
+
+.clip-path-slant {
+  clip-path: polygon(20% 0, 100% 0, 100% 100%, 0% 100%);
+}
